@@ -2,6 +2,24 @@
 
 Contributions are welcome. Please follow these guidelines.
 
+## Before you start
+
+- Open an issue that describes the problem, or find the one that already does.
+- Say in the issue that you want to work on it.
+- Open the PR after that, and link it to the issue with `Fixes #N` in the PR body.
+- If the maintainer takes a different direction, the PR may be closed with the reason. The issue stays open for the problem itself.
+
+## Branches
+
+Branch from `develop`, and target `develop` with your PR.
+
+| Prefix | Use it for | Example |
+|---|---|---|
+| `feature/<short-name>` | New behaviour | `feature/streaming-decoder` |
+| `bugfix/<short-name>` | Fixing wrong behaviour | `bugfix/header-checksum` |
+| `chore/<short-name>` | Tooling, docs, CI, refactors with no behaviour change | `chore/contributing-docs` |
+| `release/<x>`, `hotfix/<x>` | Maintainers only | |
+
 ## Getting Started
 
 1. Fork the repository
@@ -21,6 +39,12 @@ Contributions are welcome. Please follow these guidelines.
 2. Add tests for new functionality
 3. Ensure CI passes
 4. Request review from maintainers
+5. Target `develop`, and put `Fixes #N` in the PR body
+
+## Review
+
+- A maintainer reviews the PR.
+- The maintainer merges it.
 
 ## Code Style
 
@@ -42,4 +66,4 @@ Use conventional commits:
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the same license as the project.
+By contributing, you agree that your contributions will be licensed under the same license as the project. That is the dual MIT / Apache-2.0 licence: see [`LICENSE-MIT`](LICENSE-MIT) and [`LICENSE-APACHE`](LICENSE-APACHE).
