@@ -283,7 +283,7 @@ In the Ars Goetia, Haagenti is a demon who "transmutes all metals into gold." Th
 
 ## License
 
-MIT OR Apache-2.0
+Dual-licensed under MIT and Apache 2.0: see [`LICENSE-MIT`](LICENSE-MIT) and [`LICENSE-APACHE`](LICENSE-APACHE).
 
 ---
 

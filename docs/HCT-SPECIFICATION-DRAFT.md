@@ -550,4 +550,4 @@ Implementations can parse these directly to validate their DCT/IDCT outputs.
 
 ---
 
-*This specification is released under [LICENSE TBD] for the purpose of enabling interoperable implementations of HCT compression.*
+*This specification is dual-licensed under MIT and Apache 2.0 (see [`LICENSE-MIT`](../LICENSE-MIT) and [`LICENSE-APACHE`](../LICENSE-APACHE)) for the purpose of enabling interoperable implementations of HCT compression.*
