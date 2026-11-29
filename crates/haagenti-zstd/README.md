@@ -343,4 +343,4 @@ The following resources informed this implementation, though haagenti-zstd diver
 
 ## License
 
-See the workspace LICENSE file.
+Dual-licensed under MIT and Apache 2.0: see [`LICENSE-MIT`](../../LICENSE-MIT) and [`LICENSE-APACHE`](../../LICENSE-APACHE) at the repository root.

@@ -85,4 +85,4 @@ writer.finish()
 
 ## License
 
-MIT
+Dual-licensed under MIT and Apache 2.0: see [`LICENSE-MIT`](../../LICENSE-MIT) and [`LICENSE-APACHE`](../../LICENSE-APACHE) at the repository root.

@@ -66,4 +66,4 @@ Use conventional commits:
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the same license as the project. That is the dual MIT / Apache-2.0 licence: see [`LICENSE-MIT`](LICENSE-MIT) and [`LICENSE-APACHE`](LICENSE-APACHE).
+By contributing, you agree that your contributions will be licensed under the same license as the project. Dual-licensed under MIT and Apache 2.0: see [`LICENSE-MIT`](LICENSE-MIT) and [`LICENSE-APACHE`](LICENSE-APACHE).

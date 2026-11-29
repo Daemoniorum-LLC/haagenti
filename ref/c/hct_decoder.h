@@ -17,7 +17,7 @@
  *   // ... use tensor ...
  *   free(tensor);
  *
- * License: MIT (same as Haagenti)
+ * License: MIT OR Apache-2.0 (same as Haagenti)
  */
 
 #ifndef HCT_DECODER_H
